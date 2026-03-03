@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌌 WhisperWall – Galaxy of Emotions
 
 Anonymous notes appear as glowing stars in a hyper-realistic Milky Way galaxy.
@@ -66,3 +67,7 @@ WhisperWall/
 
 ## Moods
 `happy` · `sad` · `love` · `motivational`
+=======
+# Whisper-Wall
+WhisperWall is a fullstack, real-time galaxy-themed web app where anonymous notes appear as glowing stars in an evolving emotional universe. Users can post via text or voice, react with orbiting light orbs, and watch messages fade away after 24 hours.
+>>>>>>> 7c855d80d8a50e6d3dca0f4918ca6c309201baa7
