@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhisperWall – Galaxy of Emotions</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌟</text></svg>">
+<link rel="stylesheet" href="styles/styles.css">
+<link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loading">
+  <div class="l-logo">WHISPERWALL</div>
+  <div class="l-sub">Assembling the Galaxy…</div>
+  <div class="l-bar-outer"><div class="l-bar-inner" id="l-bar"></div></div>
+</div>
+
+<!-- Galaxy Canvas -->
+<canvas id="c"></canvas>
+
+<!-- Mood background overlay -->
+<div id="mood-overlay"></div>
+
+<!-- UI Layer -->
+<div id="ui">
+
+  <!-- Header -->
+  <div id="hdr">
+    <div id="logo">WHISPER<em>WALL</em></div>
+    <div id="hdr-stats">Stars: <b id="s-count">0</b> &nbsp;·&nbsp; Mood: <b id="s-mood">—</b></div>
+    <div id="ws-dot" title="WebSocket status"></div>
+  </div>
+
+  <!-- Mood Legend -->
+  <div id="legend">
+    <h3>Mood Stars</h3>
+    <div class="leg"><div class="leg-dot" style="--c:#FFD700"></div>Happy</div>
+    <div class="leg"><div class="leg-dot" style="--c:#4A9EFF"></div>Sad</div>
+    <div class="leg"><div class="leg-dot" style="--c:#FF6EB4"></div>Love</div>
+    <div class="leg"><div class="leg-dot" style="--c:#50E878"></div>Motivate</div>
+    <div class="leg"><div class="leg-dot" style="--c:#ffffff"></div>Shooting ✦</div>
+  </div>
+
+  <!-- Recent Whispers List -->
+  <div id="notes-panel">
+    <h3>Recent Whispers</h3>
+    <div id="notes-list"></div>
+  </div>
+
+  <!-- Star Tooltip -->
+  <div id="tooltip" class="panel">
+    <button id="tip-close">✕</button>
+    <div id="tip-bar"></div>
+    <div id="tip-body"></div>
+    <div id="tip-meta"></div>
+    <button id="tip-react">✦ Send Reaction Orb</button>
+  </div>
+
+  <!-- Shooting Star Reveal -->
+  <div id="sr-reveal" class="panel">
+    <div id="sr-icon">🌠</div>
+    <div id="sr-msg"></div>
+    <div id="sr-note"></div>
+    <button id="sr-close">Close</button>
+  </div>
+
+  <!-- Compose Panel -->
+  <div id="compose-panel" class="panel">
+    <h2>✦ Whisper to the Stars</h2>
+    <label>Choose Your Mood</label>
+    <div id="mood-grid">
+      <div class="mood-btn active" data-mood="happy"        style="--mc:#FFD700"><span class="emo">☀️</span>Happy</div>
+      <div class="mood-btn"        data-mood="sad"          style="--mc:#4A9EFF"><span class="emo">🌊</span>Sad</div>
+      <div class="mood-btn"        data-mood="love"         style="--mc:#FF6EB4"><span class="emo">🌸</span>Love</div>
+      <div class="mood-btn"        data-mood="motivational" style="--mc:#50E878"><span class="emo">⚡</span>Motivate</div>
+    </div>
+    <label>Your Whisper</label>
+    <textarea id="note-text" rows="3" placeholder="What does your heart whisper to the cosmos…" maxlength="280"></textarea>
+    <div id="char-count">0 / 280</div>
+    <button id="voice-btn">🎙 &nbsp;Hold to Record Voice</button>
+    <button id="post-btn">✦ &nbsp;Release into the Galaxy</button>
+  </div>
+
+  <!-- Compose trigger button -->
+  <button id="compose-btn">✦ Whisper a Star</button>
+
+  <!-- Hint text -->
+  <div id="hint">Hover stars · Click to read · Alt+drag to explore</div>
+
+  <!-- Toast notification -->
+  <div id="toast"></div>
+
+</div>
+
+<!-- App entry point — ES module -->
+<script type="module" src="src/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "whisperwall",
+  "version": "1.0.0",
+  "description": "WhisperWall – Anonymous emotional notes as glowing stars in a galaxy",
+  "private": true,
+  "scripts": {
+    "start": "cd backend && node server.js",
+    "dev":   "cd backend && npx nodemon server.js",
+    "setup": "cd backend && npm install"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
